@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fiche produit Deuro.tn : prix, format, actifs clés et conseils d’utilisation.">
+  <title>Fiche produit — Deuro.tn</title>
+  <link rel="icon" href="logo.finale.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="catalogue.js"></script>
+  <script src="product-details.js"></script>
+  <style>
+    :root{--accent:#963b58;--accent-light:#faf4f6;--ink:#29262a;--muted:#777179;--line:#e9e3e1;--soft:#f8f6f5;--paper:#fff;--green:#41734e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+    .sidebar{position:fixed;inset:0 auto 0 0;width:235px;padding:24px 18px;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;z-index:50}
+    .brand{font:600 1.65rem Georgia,serif;letter-spacing:-.03em}.brand b{color:var(--accent);font-weight:500}
+    .nav-label{margin:34px 0 10px 8px;color:#96939a;font-size:.67rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .nav-list{display:grid;gap:3px}.nav-list a{padding:10px 9px;border-radius:5px;color:#55525a;font-size:.91rem}.nav-list a:hover,.nav-list a.active{background:var(--accent-light);color:var(--accent)}
+    .side-note{margin-top:auto;padding:14px 12px;border:1px solid var(--line);border-radius:6px;background:#fcfbfc;font-size:.77rem;color:var(--muted)}.side-note b{display:block;color:var(--ink);font-size:.8rem;margin-bottom:4px}
+    .site{min-height:100vh;margin-left:235px}.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}.top-inner{max-width:1180px;margin:auto;padding:13px 28px;display:flex;align-items:center;gap:16px;min-height:62px}.back{font-size:.88rem;color:#615e65}.back:hover{color:var(--accent)}.spacer{flex:1}.cart-link{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:5px;padding:8px 12px;font-size:.86rem;background:#fff;color:var(--ink)}.cart-link:hover{border-color:var(--accent);color:var(--accent)}.mobile-toggle{display:none;border:0;background:transparent;font-size:1.25rem;color:var(--ink)}
+    .wrap{max-width:1180px;margin:0 auto;padding:24px 28px 60px}.crumb{font-size:.78rem;color:#89868d;margin:1px 0 20px}.crumb a:hover{color:var(--accent)}
+    .product-hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,4.2vw,58px);align-items:start}
+    .visual{background:var(--soft);border:1px solid var(--line);border-radius:6px;overflow:hidden}.visual>img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;padding:28px}.gallery-thumbs{display:flex;gap:8px;padding:0 12px 12px;overflow-x:auto}.gallery-thumbs button{width:64px;height:64px;flex:none;border:1px solid var(--line);border-radius:4px;background:#fff;overflow:hidden}.gallery-thumbs button.selected{border:2px solid var(--accent)}.gallery-thumbs img{width:100%;height:100%;object-fit:contain}.gallery-count{font-size:.72rem;color:var(--muted);padding:0 14px 12px}
+    .brand-label{color:var(--accent);font-size:.8rem;font-weight:600;margin:2px 0 8px}.info h1{font-size:clamp(1.45rem,2.4vw,2.05rem);line-height:1.25;font-weight:600;letter-spacing:-.035em;margin:0 0 11px}.summary{color:#5f5c64;margin:0;max-width:600px;font-size:.95rem}
+    .price-row{display:flex;align-items:center;gap:12px;padding:18px 0 14px;margin-top:16px;border-top:1px solid var(--line)}.price{font-size:1.55rem;font-weight:700}.price s{font-size:.92rem;color:#929098;font-weight:400}.availability{font-size:.82rem;color:var(--green);margin:0 0 14px}.availability.out{color:var(--accent)}
+    .purchase{display:grid;grid-template-columns:104px 1fr;gap:10px}.qty{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:5px;height:46px;background:#fff}.qty button{width:34px;height:100%;border:0;background:transparent;color:#666;font-size:1.1rem}.qty output{font-size:.9rem}.add{min-height:46px;border:0;border-radius:5px;background:var(--accent);color:#fff;font-size:.82rem;font-weight:700;letter-spacing:.045em;text-transform:uppercase}.add:hover{background:#841f46}.add:disabled{opacity:.5;cursor:not-allowed}.note{font-size:.78rem;color:var(--muted);margin:12px 0 0}
+    .specs{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;border-top:1px solid var(--line);margin-top:20px;padding-top:15px}.specs div{font-size:.84rem;color:#55525a}.specs b{display:block;margin-bottom:3px;color:#8a878f;font-size:.68rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase}
+    .accordions{margin-top:32px;border-top:1px solid var(--line)}.accordions details{border-bottom:1px solid var(--line)}.accordions summary{list-style:none;position:relative;padding:16px 30px 16px 0;font-weight:600;font-size:.92rem;cursor:pointer}.accordions summary::-webkit-details-marker{display:none}.accordions summary::after{content:"+";position:absolute;right:4px;top:13px;color:var(--accent);font-size:1.15rem;font-weight:400}.accordions details[open] summary::after{content:"−"}.accordion-body{padding:0 4px 17px;color:#5f5c64;font-size:.88rem}.accordion-body p{margin:0}.accordion-body ul{margin:0;padding-left:19px}.accordion-body li+li{margin-top:5px}.spec-line+.spec-line{margin-top:8px}.source{font-size:.75rem;color:#8b8890;margin-top:12px}.source a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+    .cart-shade{position:fixed;inset:0;background:rgba(22,20,24,.4);z-index:85;opacity:0;visibility:hidden;transition:.25s}.cart-shade.on{opacity:1;visibility:visible}.cart-drawer{position:fixed;z-index:86;inset:0 0 0 auto;width:min(420px,92vw);background:#fff;box-shadow:-12px 0 35px rgba(0,0,0,.14);transform:translateX(105%);transition:transform .28s ease;display:flex;flex-direction:column}.cart-drawer.on{transform:none}.cart-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.cart-head h2{font-size:1.15rem}.cart-head button{font-size:1.6rem;color:var(--muted)}.cart-items{padding:14px 20px;overflow:auto;flex:1}.cart-item{display:grid;grid-template-columns:66px 1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}.cart-item img{width:66px;height:66px;object-fit:contain;background:var(--soft);border-radius:4px}.cart-item strong{display:block;font-size:.82rem;line-height:1.35}.cart-item small{color:var(--muted)}.cart-item button{padding:3px 8px;border:1px solid var(--line);border-radius:4px}.cart-foot{padding:18px 20px;border-top:1px solid var(--line)}.cart-total{display:flex;justify-content:space-between;font-weight:700;margin-bottom:12px}.cart-foot a,.cart-foot button{display:block;width:100%;padding:12px;text-align:center;border-radius:4px;background:var(--accent);color:white;font-weight:600}.cart-foot button{background:#fff;color:var(--ink);border:1px solid var(--line);margin-top:8px}.toast{position:fixed;left:calc(50% + 118px);bottom:22px;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:11px 17px;border-radius:5px;transition:transform .25s;z-index:80;max-width:90vw;text-align:center;font-size:.88rem}.toast.on{transform:translate(-50%,0)}.not-found{margin:80px auto;max-width:600px;text-align:center;background:var(--soft);padding:36px;border:1px solid var(--line);border-radius:6px}.not-found h1{font-size:1.8rem;font-weight:600}
+    footer{border-top:1px solid var(--line);color:#89868d;padding:18px 28px;text-align:center;font-size:.77rem}footer a{color:var(--accent)}.mobile-shade{display:none}
+    @media(max-width:900px){.sidebar{width:210px}.site{margin-left:210px}.toast{left:calc(50% + 105px)}.top-inner{padding-inline:20px}.wrap{padding-inline:20px}.product-hero{gap:24px}.visual>img{padding:18px}}
+    @media(max-width:720px){.sidebar{width:250px;max-width:84vw;transform:translateX(-105%);transition:transform .25s ease;box-shadow:none}.sidebar.open{transform:none;box-shadow:8px 0 24px rgba(0,0,0,.1)}.mobile-shade.on{display:block;position:fixed;inset:0;z-index:45;background:rgba(22,20,24,.35)}.site{margin-left:0}.top-inner{padding:10px 14px;min-height:56px;gap:10px}.mobile-toggle{display:block}.back{font-size:.81rem}.cart-link{padding:7px 9px}.wrap{padding:17px 14px 44px}.product-hero{grid-template-columns:1fr;gap:20px}.visual>img{aspect-ratio:1/1;padding:12px}.info h1{font-size:1.55rem}.price-row{margin-top:13px;padding:14px 0 11px}.accordions{margin-top:24px}.toast{left:50%}.specs{gap:9px 14px}}
+  </style>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">Deuro<b>.tn</b></a>
+    <div class="nav-label">Boutique</div>
+    <nav class="nav-list" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="index.html#shop">Tous les produits</a>
+      <a class="active" href="index.html#shop">Beauté & soins</a>
+      <a href="index.html#shop">Promotions</a>
+      <a href="index.html#shop">Nouveautés</a>
+    </nav>
+    <div class="nav-label">Besoin d’aide ?</div>
+    <nav class="nav-list" aria-label="Informations">
+      <a href="index.html?page=contact">Contact</a>
+      <a href="index.html?page=cgv">Conditions de vente</a>
+    </nav>
+    <div class="side-note"><b>Approvisionnement</b>YesStyle importé depuis la France · Medicube acheté sur le site officiel.</div>
+  </aside>
+  <div class="mobile-shade" id="mobileShade"></div>
+  <div class="site">
+    <header class="top">
+      <div class="top-inner">
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <a class="back" href="index.html#shop">← Retour à la boutique</a>
+        <span class="spacer"></span>
+        <button class="cart-link" id="openCart">Panier <span id="cart-count">0</span></button>
+      </div>
+    </header>
+    <main class="wrap" id="app"></main>
+    <footer>Deuro.tn · Soins et beauté · <a href="index.html#shop">Continuer mes achats</a></footer>
+  </div>
+  <div class="cart-shade" id="cartShade"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Panier" aria-modal="true" role="dialog"><div class="cart-head"><h2>Mon panier <span id="drawerCount"></span></h2><button id="drawerClose" aria-label="Fermer">×</button></div><div class="cart-items" id="drawerItems"></div><div class="cart-foot"><div class="cart-total"><span>Sous-total</span><span id="drawerTotal">0 DT</span></div><a href="index.html?cart=1">Continuer vers la commande</a><button id="drawerContinue">Continuer mes achats</button></div></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+    const params = new URLSearchParams(location.search);
+    const id = params.get("id");
+    const defaults = window.DEURO_PRODUCTS || [];
+    let saved = [];
+    try { saved = JSON.parse(localStorage.getItem("deuro_products") || "[]"); } catch (_) {}
+    let product = saved.find(item => item.id === id) || defaults.find(item => item.id === id);
+    const details = (window.DEURO_PRODUCT_DETAILS || {})[id];
+    const app = document.getElementById("app");
+    const fmt = value => `${new Intl.NumberFormat("fr-FR", {maximumFractionDigits:2}).format(Number(value)||0)} DT`;
+    const formatExpiry = value => {
+      if (!/^\d{4}-\d{2}$/.test(value || "")) return value || "";
+      const [year, month] = value.split("-").map(Number);
+      return new Intl.DateTimeFormat("fr-FR", {month:"long", year:"numeric"}).format(new Date(year, month - 1, 1));
+    };
+    const toggle = document.getElementById("mobileToggle");
+    const sidebar = document.getElementById("sidebar");
+    const shade = document.getElementById("mobileShade");
+    function setMenu(open){sidebar.classList.toggle("open",open);shade.classList.toggle("on",open);toggle.setAttribute("aria-expanded",String(open));}
+    toggle.addEventListener("click",()=>setMenu(!sidebar.classList.contains("open")));
+    shade.addEventListener("click",()=>setMenu(false));
+    sidebar.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>setMenu(false)));
+
+    function updateCartCount(){
+      try { const items=JSON.parse(localStorage.getItem("deuro_cart")||"[]"); document.getElementById("cart-count").textContent=items.reduce((sum,item)=>sum+(Number(item.qty)||0),0); } catch(_){ }
+    }
+    function accordion(title, body, open=false){
+      return `<details ${open?"open":""}><summary>${esc(title)}</summary><div class="accordion-body">${body}</div></details>`;
+    }
+    function list(items){
+      if(!items || !items.length) return `<p>Consulter la liste des ingrédients sur l’emballage.</p>`;
+      return `<ul>${items.map(item=>`<li>${esc(item)}</li>`).join("")}</ul>`;
+    }
+    function showNotFound(){
+      app.innerHTML='<section class="not-found"><h1>Produit introuvable</h1><p>Retourne au catalogue pour choisir un produit.</p><p><a href="index.html#shop">Voir la boutique</a></p></section>';
+    }
+    function render(){
+      if(!product || !details){showNotFound();return;}
+      const image=(product.images||[])[0]||"";
+      const soldOut=!!product.soldOut;
+      document.title=`${product.name} · Deuro.tn`;
+      const lotBody=`<div class="spec-line"><b>Numéro de lot :</b> ${product.batchNumber?esc(product.batchNumber):"À confirmer pour le stock actuel."}</div><div class="spec-line"><b>Durabilité :</b> ${product.expiryDate?`À utiliser de préférence avant fin ${esc(formatExpiry(product.expiryDate))}`:"Consulter l’emballage du produit livré."}</div>${product.pao?`<div class="spec-line"><b>Après ouverture :</b> ${esc(product.pao)}</div>`:""}<p class="note">Ces informations peuvent changer au prochain réapprovisionnement.</p>`;
+      const specsBody=`<div class="spec-line"><b>Format :</b> ${esc(details.format||"Voir emballage")}</div><div class="spec-line"><b>Type de peau / cheveux :</b> ${esc(details.profile||"Voir emballage")}</div><div class="spec-line"><b>Approvisionnement :</b> ${esc(product.supplier||"À confirmer")}</div>`;
+      const caution=details.caution?`<p>${esc(details.caution)}</p>`:`<p>Lire les indications et précautions présentes sur l’emballage.</p>`;
+      const source=details.source?`<p class="source">Informations produit : <a href="${esc(details.source)}" target="_blank" rel="noopener noreferrer">fiche de référence</a>.</p>`:"";
+      const gallery=(product.images||[]).filter(Boolean).slice(0,4);
+      app.innerHTML=`
+        <nav class="crumb"><a href="index.html">Accueil</a> / <a href="index.html#shop">Beauté & soins</a> / ${esc(product.name)}</nav>
+        <section class="product-hero">
+          <div class="visual"><img id="heroImage" src="${esc(image)}" alt="${esc(product.name)}">${gallery.length>1?`<div class="gallery-thumbs" aria-label="Photos du produit">${gallery.map((src,i)=>`<button type="button" class="${i===0?"selected":""}" data-image="${esc(src)}" aria-label="Afficher la photo ${i+1}"><img src="${esc(src)}" alt=""></button>`).join("")}</div>`:`<div class="gallery-count">${gallery.length} photo ajoutée sur 4 · ajoute les photos manquantes via l’administration</div>`}</div>
+          <div class="info">
+            <div class="brand-label">${esc(details.brand||"Deuro.tn")}</div>
+            <h1>${esc(product.name)}</h1>
+            <p class="summary">${esc(product.description||"Voir les détails du produit ci-dessous.")}</p>
+            <div class="price-row"><div class="price">${fmt(product.price)}</div>${product.oldPrice>product.price?`<s>${fmt(product.oldPrice)}</s>`:""}</div>
+            <div class="availability ${soldOut?"out":""}">${soldOut?"Épuisé":"Disponible · Paiement à la livraison"}</div>
+            <div class="purchase">
+              <div class="qty"><button type="button" id="minus" aria-label="Diminuer la quantité">−</button><output id="qty">1</output><button type="button" id="plus" aria-label="Augmenter la quantité">+</button></div>
+              <button class="add" id="add" ${soldOut?"disabled":""}>${soldOut?"Épuisé":"Ajouter au panier"}</button>
+            </div>
+            <p class="note">Livraison dans toute la Tunisie · Frais indiqués au panier.</p>
+            <div class="accordions">
+              ${accordion("Détails du produit",specsBody,true)}
+              ${accordion("Ingrédients clés",`${list(details.components)}<p class="note">Pour la liste INCI complète, consultez l’emballage.</p>${source}`)}
+              ${accordion("Conseils d’utilisation",`<p>${esc(details.usage||"Suivre les instructions présentes sur l’emballage.")}</p>`)}
+              ${accordion("Lot et date de durabilité",lotBody)}
+              ${accordion("Précautions",caution)}
+            </div>
+          </div>
+        </section>`;
+      document.querySelectorAll(".gallery-thumbs [data-image]").forEach(button=>button.onclick=()=>{document.getElementById("heroImage").src=button.dataset.image;document.querySelectorAll(".gallery-thumbs button").forEach(x=>x.classList.toggle("selected",x===button));});
+      let quantity=1;
+      document.getElementById("minus").onclick=()=>{quantity=Math.max(1,quantity-1);document.getElementById("qty").textContent=quantity;};
+      document.getElementById("plus").onclick=()=>{quantity=Math.min(10,quantity+1);document.getElementById("qty").textContent=quantity;};
+      document.getElementById("add").onclick=()=>{
+        if(soldOut)return;
+        let cart=[];try{cart=JSON.parse(localStorage.getItem("deuro_cart")||"[]");}catch(_){cart=[];}
+        const key=`${product.id}||`;
+        const existing=cart.find(item=>item.key===key);
+        if(existing)existing.qty=(Number(existing.qty)||0)+quantity;
+        else cart.push({key,id:product.id,name:product.name,price:Number(product.price)||0,img:image,category:product.category||"Beauté",size:null,gender:null,qty:quantity});
+        localStorage.setItem("deuro_cart",JSON.stringify(cart));
+        updateCartCount();renderDrawer();setDrawer(true);
+        const toast=document.getElementById("toast");toast.textContent=`${quantity} article${quantity>1?"s":""} ajouté${quantity>1?"s":""} au panier`;toast.classList.add("on");setTimeout(()=>toast.classList.remove("on"),2200);
+      };
+      updateCartCount();
+    }
+    document.getElementById("openCart").onclick=()=>{renderDrawer();setDrawer(true);};
+    function readCart(){try{return JSON.parse(localStorage.getItem("deuro_cart")||"[]");}catch(_){return[];}}
+    function renderDrawer(){const cart=readCart();document.getElementById("drawerCount").textContent=cart.length?`(${cart.reduce((n,x)=>n+(Number(x.qty)||0),0)})`:"";document.getElementById("drawerItems").innerHTML=cart.length?cart.map(x=>`<div class="cart-item"><img src="${esc(x.img||"")}" alt=""><div><strong>${esc(x.name)}</strong><small>${Number(x.qty)||1} × ${fmt(x.price)}</small></div><b>${fmt((Number(x.qty)||1)*(Number(x.price)||0))}</b></div>`).join(""):`<p style="text-align:center;color:var(--muted);padding:40px 0">Votre panier est vide.</p>`;document.getElementById("drawerTotal").textContent=fmt(cart.reduce((n,x)=>n+(Number(x.qty)||1)*(Number(x.price)||0),0));}
+    function setDrawer(on){document.getElementById("cartDrawer").classList.toggle("on",on);document.getElementById("cartShade").classList.toggle("on",on);document.body.style.overflow=on?"hidden":"";}
+    document.getElementById("drawerClose").onclick=()=>setDrawer(false);document.getElementById("drawerContinue").onclick=()=>setDrawer(false);document.getElementById("cartShade").onclick=()=>setDrawer(false);
+    document.addEventListener("keydown",e=>{if(e.key==="Escape")setDrawer(false);});
+    async function loadProduct(){try{const r=await fetch(`/api/products`);if(r.ok){const all=await r.json();const fromDb=all.find(x=>x.id===id);if(fromDb)product=fromDb;}}catch(_){}render();}
+    loadProduct();
+  </script>
+</body>
+</html>
