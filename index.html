@@ -7,25 +7,25 @@
 <meta name="description" content="Deuro.tn : vêtements, chaussures, accessoires, maison, électronique et beauté. Livraison dans toute la Tunisie, paiement à la livraison.">
 <link rel="icon" href="logo.finale.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--noir:#0b0b0c;--noir2:#17171a;--ivoire:#f7f3ea;--ivoire2:#efe8da;--or:#c9a96e;--or2:#e6d1a2;--bord:#7a1f2b;--txt:#1b1b1d;--mut:#77706a;--line:#e2d9c7;--r:4px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--ivoire);color:var(--txt);line-height:1.5;overflow-x:hidden}
-[dir=rtl] body,[dir=rtl] button,[dir=rtl] input,[dir=rtl] select,[dir=rtl] textarea{font-family:Tajawal,Inter,sans-serif}
+
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0}
 img{display:block;max-width:100%}
 .serif{font-family:"Playfair Display",Georgia,serif}
 .lbl{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
-[dir=rtl] .lbl{letter-spacing:0}
+
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-/* intro */
-#intro{position:fixed;inset:0;background:var(--noir);z-index:200;display:grid;place-items:center;transition:opacity .7s,visibility .7s}
-#intro img{width:120px;height:120px;border-radius:50%;object-fit:cover;animation:pulse 1.4s ease-in-out infinite}
-#intro.out{opacity:0;visibility:hidden}
-@keyframes pulse{50%{transform:scale(1.06);opacity:.8}}
+
+
+
+
+
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.96);backdrop-filter:blur(8px);color:var(--ivoire);border-bottom:1px solid rgba(201,169,110,.25);transition:padding .3s}
 header .wrap{display:flex;align-items:center;gap:14px;height:72px;transition:height .3s}
@@ -46,7 +46,7 @@ header.small .wrap{height:56px}
 .ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:90;opacity:0;visibility:hidden;transition:.3s}
 .ov.on{opacity:1;visibility:visible}
 #side{position:fixed;top:0;bottom:0;inset-inline-start:0;width:300px;max-width:85vw;background:var(--noir);color:var(--ivoire);z-index:100;transform:translateX(-100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);padding:24px;overflow:auto;border-inline-end:1px solid var(--or)}
-[dir=rtl] #side{transform:translateX(100%)}
+
 #side.on{transform:none}
 #side .brand{display:block;margin-bottom:28px}
 #side a,#side button.it{display:flex;justify-content:space-between;width:100%;padding:12px 0;color:var(--ivoire);text-decoration:none;border-bottom:1px solid rgba(201,169,110,.15);text-align:start}
@@ -58,7 +58,7 @@ header.small .wrap{height:56px}
 /* hero */
 .hero{background:var(--noir);color:var(--ivoire);overflow:hidden;position:relative}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 50%,rgba(201,169,110,.18),transparent 55%)}
-.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:40px;min-height:520px;position:relative;padding-top:50px;padding-bottom:50px}
+.hero .wrap{display:grid;grid-template-columns:1fr;align-items:center;text-align:center;position:relative;padding-top:50px;padding-bottom:50px}
 .hero h1{font-family:"Playfair Display",serif;font-size:clamp(2.6rem,6vw,5rem);line-height:1.05;font-weight:500}
 .shine{font-style:italic;background:linear-gradient(100deg,var(--or) 20%,#fff3d4 40%,var(--or) 60%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
 @keyframes shine{to{background-position:-250% 0}}
@@ -68,26 +68,26 @@ header.small .wrap{height:56px}
 .btn:disabled{opacity:.4;cursor:not-allowed}
 .btn.dark{background:var(--noir);color:var(--or)}
 .btn.ghost{background:transparent;border:1px solid var(--or);color:var(--or)}
-.coin{justify-self:center;position:relative;width:min(340px,70vw);aspect-ratio:1}
-.coin img{position:absolute;inset:12%;width:76%;height:76%;border-radius:50%;object-fit:cover;animation:float 5s ease-in-out infinite;box-shadow:0 30px 60px -20px rgba(201,169,110,.45)}
-.coin .ring{position:absolute;inset:2%;border-radius:50%;border:1px solid transparent;border-top-color:var(--or);border-right-color:rgba(201,169,110,.4);animation:spin 9s linear infinite}
-.coin .ring.b{inset:6%;animation-duration:14s;animation-direction:reverse;border-top-color:rgba(201,169,110,.5);border-right-color:transparent;border-bottom-color:rgba(201,169,110,.25)}
-@keyframes float{50%{transform:translateY(-14px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
+
+
+
+
+
+
 /* trust */
-.trust{background:var(--ivoire2);border-bottom:1px solid var(--line)}
-.trust .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
-.trust div{display:flex;gap:14px;align-items:center}
-.trust svg{flex:none;color:var(--or)}
-.trust strong{display:block;font-family:"Playfair Display",serif;font-weight:500}
-.trust small{color:var(--mut)}
+
+
+
+
+
+
 /* sourcing */
-.origin-strip{background:var(--ivoire2);border-bottom:1px solid var(--line);padding:22px 0}
-.origin-card{display:flex;align-items:flex-start;gap:15px;max-width:900px;margin:0 auto}
-.origin-mark{display:grid;place-items:center;flex:none;width:38px;height:38px;border:1px solid var(--or);border-radius:50%;color:var(--or);font-size:1.2rem}
-.origin-card h2{font-family:"Playfair Display",serif;font-weight:500;font-size:1.2rem;margin:0 0 3px}
-.origin-card p{color:#4b4640;margin:0}
-.origin-card small{display:block;color:var(--mut);margin-top:4px}
+
+
+
+
+
+
 /* shop */
 #shop{padding:70px 0}
 .sec-h{text-align:center;margin-bottom:34px}
@@ -106,16 +106,13 @@ header.small .wrap{height:56px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px 20px}
 .card{cursor:pointer;opacity:0;transform:translateY(28px);transition:opacity .6s,transform .6s}
 .card.in{opacity:1;transform:none}
-.card .ph{position:relative;aspect-ratio:3/4;background:var(--ivoire2);overflow:hidden;border-radius:var(--r)}
-.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform .8s}
-.card .ph img.b{opacity:0}
-.card:hover .ph img.b{opacity:1}
-.card:hover .ph img{transform:scale(1.04)}
+.card .ph{position:relative;aspect-ratio:1;background:#fff;overflow:hidden;border:1px solid var(--line);border-radius:8px}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:clamp(7px,1vw,14px)}
 .badge{position:absolute;top:10px;inset-inline-start:10px;z-index:2;padding:4px 9px;font-size:.7rem;font-weight:600;border-radius:2px}
 .badge.promo{background:var(--bord);color:#fff}
 .badge.out{background:var(--noir);color:var(--or);top:auto;bottom:10px}
 .card .cat{color:var(--mut);margin-top:12px;font-size:.65rem}
-.card h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.05rem;margin:2px 0 4px}
+.card h3{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:1rem;line-height:1.4;margin:3px 0 6px}
 .price{font-weight:600}
 .price s{color:var(--mut);font-weight:400;margin-inline-start:8px;font-size:.88em}
 .skel .ph{background:linear-gradient(90deg,#e9e2d3 25%,#f3eee3 50%,#e9e2d3 75%);background-size:200% 100%;animation:sk 1.3s infinite}
@@ -156,7 +153,7 @@ header.small .wrap{height:56px}
 .legal ul{padding-inline-start:20px}
 /* drawer */
 #cart{position:fixed;top:0;bottom:0;inset-inline-end:0;width:420px;max-width:100vw;background:var(--ivoire);z-index:110;transform:translateX(100%);transition:transform .38s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
-[dir=rtl] #cart{transform:translateX(-100%)}
+
 #cart.on{transform:none}
 .ch{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;background:var(--noir);color:var(--ivoire)}
 .ch h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.4rem}
@@ -220,8 +217,8 @@ footer a:hover,footer button:hover{color:var(--or)}
 @media(max-width:860px){
 .hero .wrap{grid-template-columns:1fr;text-align:center;min-height:auto}
 .hero p{margin-inline:auto}
-.coin{order:-1;width:220px}
-.trust .wrap{grid-template-columns:1fr}
+
+
 .pd{grid-template-columns:1fr}
 footer .wrap{grid-template-columns:1fr}
 .grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}
@@ -230,12 +227,12 @@ footer .wrap{grid-template-columns:1fr}
 .form .g{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
-/* logo recadré (supprime le fond noir) */
-:root{--zoom:1.62}
-.coin .disc{position:absolute;inset:12%;border-radius:50%;overflow:hidden;animation:float 5s ease-in-out infinite;box-shadow:0 30px 60px -20px rgba(201,169,110,.45),0 0 0 2px rgba(201,169,110,.55)}
-.coin .disc img{position:static;width:100%;height:100%;border-radius:0;box-shadow:none;animation:none;object-fit:cover;transform:scale(var(--zoom))}
-#intro .disc2{display:block;width:120px;height:120px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px var(--or);animation:pulse 1.4s ease-in-out infinite}
-#intro .disc2 img{width:100%;height:100%;border-radius:0;animation:none;object-fit:cover;transform:scale(var(--zoom))}
+
+
+
+
+
+
 
 /* Palette claire et navigation persistante */
 :root{--noir:#fff;--noir2:#f5f5f7;--ivoire:#fff;--ivoire2:#f7f7f8;--or:#a32655;--or2:#c04c76;--bord:#a32655;--txt:#25242a;--mut:#77757d;--line:#e7e5e9}
@@ -256,29 +253,19 @@ footer h4{color:#f1afc5}
 footer a:hover,footer button:hover{color:#f1afc5}
 #cart .ch{background:#f7f6f8;color:var(--txt);border-bottom:1px solid var(--line)}
 #cart .ch button{color:var(--or)}
-#intro{background:#fff}
-#intro .disc2{box-shadow:0 0 0 1px var(--or)}
-.origin-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px}
-.origin-mark{color:var(--or)}
-@media(min-width:861px){
-  header,.hero,.trust,.origin-strip,#shop,footer{margin-left:248px;width:calc(100% - 248px)}
-  #side{transform:none;position:fixed;inset:0 auto 0 0;width:248px;max-width:none;padding:26px 18px;background:#fff;color:var(--txt);border-inline-end:1px solid var(--line);box-shadow:4px 0 18px rgba(30,25,35,.035);z-index:70}
-  #side .brand{color:var(--txt);font-size:1.55rem;margin:4px 0 30px}
-  #side a,#side button.it{color:#45434a;border-bottom:1px solid #f0eef1;padding:11px 8px;border-radius:4px}
-  #side a:hover,#side button.it:hover{color:var(--or);background:#faf4f7}
-  #side #catList{max-height:600px}
-  #catList a{padding-inline-start:16px}
-  .burger{display:none}
-  #ov{display:none!important}
-  #adminBtn{inset-inline-start:260px}
-}
-@media(max-width:860px){
-  header,.hero,.trust,.origin-strip,#shop,footer{margin-left:0;width:100%}
-  #side{background:#fff;color:var(--txt);border-inline-end:1px solid var(--line)}
-  #side a,#side button.it{color:#45434a}
-  #side .brand{color:var(--txt)}
-  .origin-card{padding:15px}
-}
+
+
+
+
+#side{background:#fff;color:var(--txt);visibility:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),visibility .35s}
+#side.on{visibility:visible}
+#side a,#side button.it{color:#45434a;border-bottom:1px solid #f0eef1;padding:11px 8px;border-radius:4px}
+#side a:hover,#side button.it:hover{color:var(--or);background:#faf4f7}
+#catList a{padding-inline-start:16px}
+#side .side-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+#side .side-head .brand{width:auto;margin:0;padding:4px 8px;border:0}
+#sideClose{display:grid;place-items:center;min-width:40px;height:40px;color:var(--or);font-size:1.55rem;border-radius:6px}
+#sideClose:hover{background:#faf4f7}
 
 /* Finition plus douce et titre lisible dans tous les navigateurs */
 :root{--or:#963b58;--or2:#b35b75;--bord:#963b58;--ivoire2:#f8f5f3;--line:#e9e3e1;--mut:#777179}
@@ -290,33 +277,115 @@ header .brand{color:#29262a}
 .cartbtn .n{background:#963b58;color:#fff}
 #side{border-inline-end-color:#e9e3e1}
 .hero{background:#f8f5f3}
-.hero .wrap{min-height:490px}
+.hero .wrap{padding-block:clamp(36px,5vw,68px)}
 .hero h1{font-size:clamp(2.8rem,5.2vw,4.7rem);line-height:1.04;letter-spacing:-.035em;color:#29262a}
 .shine{display:inline-block;background:none!important;background-clip:border-box!important;-webkit-background-clip:border-box!important;color:#963b58!important;-webkit-text-fill-color:#963b58!important;animation:none!important;font-style:normal}
-.hero p{color:#68636a}
+.hero p{color:#68636a;margin:16px auto 24px;max-width:52ch}
+.hero-service{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 12px;max-width:640px;margin:17px auto 0;color:#6c4a57;font-size:.81rem;list-style:none}
+.hero-service li{display:flex;align-items:center;gap:7px}
+.hero-service svg{width:17px;height:17px;flex:none;color:var(--or)}
+@media(max-width:500px){.hero-service{flex-direction:column;gap:7px}}
 .btn{background:#963b58}
 .btn:hover{background:#7d2c46}
 .btn.ghost{border-color:#963b58;color:#963b58}
-.origin-mark{border-color:#963b58;color:#963b58}
+
 .chip.on,.seg button.on{background:#963b58;border-color:#963b58;color:#fff}
 @media(max-width:860px){.hero .wrap{min-height:auto;padding-top:42px;padding-bottom:42px}}
 
+
+
+
+
+
+
+
+.origin-strip{
+  padding:clamp(20px,3vw,34px) 0;
+  text-align:center;
+  color:#873353;
+}
+.origin-statement{
+  margin:0 auto;
+  max-width:32ch;
+  font-family:"Playfair Display",Georgia,serif;
+  font-size:clamp(1.3rem,2.4vw,2rem);
+  font-weight:600;
+  line-height:1.28;
+  text-wrap:balance;
+}
+.origin-caption{
+  margin:6px auto 0;
+  font-size:clamp(.84rem,1.4vw,.98rem);
+  line-height:1.45;
+  text-wrap:balance;
+}
+.hero-heading {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(22px,5vw,68px);
+  margin:12px auto 0;
+}
+.hero-coin {
+  position:relative;
+  flex:none;
+  width:clamp(168px,19vw,252px);
+  aspect-ratio:1;
+}
+.hero-coin-disc {
+  position:absolute;
+  inset:10%;
+  border-radius:50%;
+  overflow:hidden;
+  box-shadow:0 12px 30px -14px #9d7746aa,0 0 0 1px #c9a96e88;
+  animation:hero-coin-float 5s ease-in-out infinite;
+}
+.hero-coin-disc img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transform:scale(1.62);
+}
+.hero-coin-ring {
+  position:absolute;
+  inset:1%;
+  border:1px solid transparent;
+  border-top-color:#c9a96eaa;
+  border-right-color:#963b5855;
+  border-radius:50%;
+  animation:hero-coin-turn 9s linear infinite;
+}
+.hero-coin-ring.inner {
+  inset:5%;
+  border-right-color:transparent;
+  border-bottom-color:#c9a96e55;
+  animation-duration:14s;
+  animation-direction:reverse;
+}
+@keyframes hero-coin-float {50%{transform:translateY(-9px)}}
+@keyframes hero-coin-turn {to{transform:rotate(360deg)}}
+@media(max-width:600px){
+  .hero-heading{flex-direction:column;gap:12px;margin-top:8px}
+  .hero-coin{order:-1;width:clamp(104px,26vw,145px)}
+}
 </style>
 </head>
 <body>
-<div id="intro"><span class="disc2"><img src="logo.finale.png" alt="Deuro"></span></div>
 
 <header id="hdr"><div class="wrap">
-  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <button class="burger" id="burger" aria-label="Menu" aria-controls="side" aria-expanded="false"><span></span><span></span><span></span></button>
   <a href="#" class="brand" data-go="home">Deuro<b>.tn</b></a>
   <div class="hspace"></div>
-  <div class="langs" id="langs"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="ar">ع</button></div>
-  <button class="cartbtn" id="cartBtn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span class="t" data-i="cart"></span><span class="n" id="cartN">0</span></button>
+  <div class="langs" id="langs"><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+  <button class="cartbtn" id="cartBtn" aria-controls="cart" aria-expanded="false"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><span class="t" data-i="cart"></span><span class="n" id="cartN">0</span></button>
 </div></header>
 
 <div class="ov" id="ov"></div>
-<nav id="side">
-  <a href="#" class="brand" data-go="home">Deuro<b>.tn</b></a>
+<nav id="side" aria-label="Menu" inert>
+  <div class="side-head">
+    <a href="#" class="brand" data-go="home">Deuro<b>.tn</b></a>
+    <button type="button" id="sideClose" aria-label="Fermer le menu">×</button>
+  </div>
   <a href="#" data-go="home" data-i="home"></a>
   <button class="it" id="catTgl"><span data-i="cats"></span><span id="catArr">+</span></button>
   <div id="catList"></div>
@@ -331,23 +400,32 @@ header .brand{color:#29262a}
   <a href="#" target="_blank" rel="noopener" class="igLink">Instagram ↗</a>
 </nav>
 
+<section class="origin-strip" aria-labelledby="origin-title">
+  <div class="wrap">
+    <h2 class="origin-statement" id="origin-title" data-i="originTitle">Tous nos produits sont importés de France</h2>
+    <p class="origin-caption" data-i="originCaption">Achetés sur les sites officiels de YesStyle et de Medicube.</p>
+  </div>
+</section>
+
 <section class="hero" id="home"><div class="wrap">
   <div>
     <div class="lbl" style="color:var(--or)" data-i="heroTag"></div>
-    <h1 style="margin-top:14px"><span data-i="heroA"></span><br><span class="shine">Just Deuro.</span></h1>
+    <div class="hero-heading">
+      <h1><span data-i="heroA"></span><br><span class="shine">Just Deuro.</span></h1>
+      <div class="hero-coin" aria-hidden="true">
+        <span class="hero-coin-ring"></span>
+        <span class="hero-coin-ring inner"></span>
+        <span class="hero-coin-disc"><img src="logo.finale.png" alt="" width="200" height="200"></span>
+      </div>
+    </div>
     <p data-i="heroP"></p>
     <a href="#shop" class="btn" data-i="shopNow"></a>
+    <ul class="hero-service">
+      <li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg><span data-i="serviceDelivery"></span></li>
+      <li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="1"/><circle cx="12" cy="12" r="2.5"/></svg><span data-i="servicePayment"></span></li>
+    </ul>
   </div>
-  <div class="coin"><span class="ring"></span><span class="ring b"></span><span class="disc"><img src="logo.finale.png" alt="Deuro"></span></div>
 </div></section>
-
-<section class="trust"><div class="wrap">
-  <div><svg width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg><span><strong data-i="t1"></strong><small data-i="t1s"></small></span></div>
-  <div><svg width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="1"/><circle cx="12" cy="12" r="2.5"/></svg><span><strong data-i="t2"></strong><small data-i="t2s"></small></span></div>
-  <div><svg width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg><span><strong data-i="t3"></strong><small data-i="t3s"></small></span></div>
-</div></section>
-
-<section class="origin-strip"><div class="wrap"><div class="origin-card"><span class="origin-mark" aria-hidden="true">✦</span><div><h2 data-i="originTitle"></h2><p data-i="originText"></p><small data-i="originNote"></small></div></div></div></section>
 
 <section id="shop"><div class="wrap">
   <div class="sec-h"><div class="lbl" data-i="shopTag"></div><h2 data-i="shopH"></h2></div>
@@ -362,7 +440,7 @@ header .brand{color:#29262a}
 
 <footer><div class="wrap">
   <div><div class="brand" style="font-size:1.8rem">Deuro<b>.tn</b></div><p style="margin-top:10px;max-width:340px" data-i="footP"></p></div>
-  <div><h4 class="lbl" data-i="info"></h4><button data-page="contact" data-i="contact"></button><button data-page="cgv" data-i="cgv"></button><button data-page="mentions" data-i="mentions"></button></div>
+  <div><h4 class="lbl" data-i="info"></h4><button data-page="contact" data-i="contact"></button><button data-page="cgv" data-i="cgv"></button></div>
   <div><h4 class="lbl" data-i="follow"></h4><a href="#" target="_blank" rel="noopener" class="igLink">Instagram</a></div>
 </div><div class="copy">© <span id="yr"></span> Deuro.tn — Tout en un. Just Deuro.</div></footer>
 
@@ -403,7 +481,7 @@ header .brand{color:#29262a}
 <button class="btn dark" id="adminBtn">Admin</button>
 <div id="toast"></div>
 
-<script src="catalogue.js"></script>
+<script src="catalogue.js?v=photos-officielles-1"></script>
 <script src="product-details.js"></script>
 <script>
 /* ================= CONFIGURATION ================= */
@@ -421,27 +499,27 @@ const LEGAL = {                        // les champs vides ne s'affichent pas
 /* ============================================================= */
 
 const CATS = {
-  "Vêtements":{en:"Clothing",ar:"ملابس"},
-  "Chaussures":{en:"Shoes",ar:"أحذية"},
-  "Accessoires":{en:"Accessories",ar:"إكسسوارات"},
-  "Maison":{en:"Home",ar:"المنزل"},
-  "Électronique":{en:"Electronics",ar:"إلكترونيات"},
-  "Beauté":{en:"Beauty",ar:"جمال"},
-  "Autres":{en:"Other",ar:"أخرى"}
+  "Vêtements":{en:"Clothing"},
+  "Chaussures":{en:"Shoes"},
+  "Accessoires":{en:"Accessories"},
+  "Maison":{en:"Home"},
+  "Électronique":{en:"Electronics"},
+  "Beauté":{en:"Beauty"},
+  "Autres":{en:"Other"}
 };
-const GOVS = [["Tunis","تونس"],["Ariana","أريانة"],["Ben Arous","بن عروس"],["Manouba","منوبة"],["Nabeul","نابل"],["Zaghouan","زغوان"],["Bizerte","بنزرت"],["Béja","باجة"],["Jendouba","جندوبة"],["Le Kef","الكاف"],["Siliana","سليانة"],["Sousse","سوسة"],["Monastir","المنستير"],["Mahdia","المهدية"],["Sfax","صفاقس"],["Kairouan","القيروان"],["Kasserine","القصرين"],["Sidi Bouzid","سيدي بوزيد"],["Gabès","قابس"],["Médenine","مدنين"],["Tataouine","تطاوين"],["Gafsa","قفصة"],["Tozeur","توزر"],["Kébili","قبلي"]];
+const GOVS = ["Tunis","Ariana","Ben Arous","Manouba","Nabeul","Zaghouan","Bizerte","Béja","Jendouba","Le Kef","Siliana","Sousse","Monastir","Mahdia","Sfax","Kairouan","Kasserine","Sidi Bouzid","Gabès","Médenine","Tataouine","Gafsa","Tozeur","Kébili"];
 
 const T = {
-fr:{cart:"Panier",home:"Accueil",cats:"Catégories",promos:"Promotions",news:"Nouveautés",men:"Homme",women:"Femme",contact:"Contact",cgv:"CGV",mentions:"Mentions légales",heroTag:"Boutique en ligne · Tunisie",heroA:"Tout en un.",heroP:"Mode, chaussures, accessoires, maison, électronique et beauté. Une sélection soignée, livrée chez vous partout en Tunisie.",shopNow:"Découvrir la boutique",t1:"Livraison partout en Tunisie",t1s:"Offerte dès "+FREE_SHIP+" TND",t2:"Paiement à la livraison",t2s:"En espèces, à réception",t3:"Commande simple",t3s:"Confirmée par téléphone",originTitle:"Approvisionnement transparent",originText:"Les produits YesStyle sont importés depuis la France. Les produits Medicube sont achetés sur le site officiel de Medicube.",originNote:"Le lot et les informations de durabilité dépendent du stock disponible et de l’emballage.",shopTag:"La sélection",shopH:"Notre boutique",search:"Rechercher un produit…",sNew:"Nouveautés",sAsc:"Prix croissant",sDesc:"Prix décroissant",all:"Tous",out:"Épuisé",none:"Aucun produit trouvé.",footP:"Tout en un. Just Deuro. — Votre boutique en ligne en Tunisie, paiement à la livraison.",info:"Informations",follow:"Suivez-nous",yourCart:"Votre panier",sub:"Sous-total",shipping:"Livraison",total:"Total",order:"Commander",free:"Offerte",emptyCart:"Votre panier est vide.",left:a=>`Plus que <b>${a}</b> pour la livraison gratuite`,got:"Livraison gratuite débloquée ✓",size:"Taille",shoe:"Pointure",gender:"Catégorie",add:"Ajouter au panier",pickSize:"Choisissez une taille.",pickShoe:"Choisissez une pointure.",pickGender:"Choisissez Homme ou Femme.",added:"Ajouté au panier",remove:"Retirer",ofH:"Finaliser la commande",ofP:"Paiement en espèces à la livraison.",lname:"Nom",fname:"Prénom",phone:"Téléphone (8 chiffres)",gov:"Gouvernorat",addr:"Adresse complète",choose:"Choisir…",send:"Envoyer via Instagram",ofNote:"Le message de commande sera copié. Collez-le dans la conversation Instagram et envoyez-le. Nous vous confirmerons par téléphone.",errFill:"Merci de remplir tous les champs.",errTel:"Le téléphone doit contenir 8 chiffres.",copied:"Message copié ! Collez-le dans Instagram.",toPay:"À payer à la livraison"},
-en:{cart:"Cart",home:"Home",cats:"Categories",promos:"Sale",news:"New in",men:"Men",women:"Women",contact:"Contact",cgv:"Terms of sale",mentions:"Legal notice",heroTag:"Online store · Tunisia",heroA:"All in one.",heroP:"Fashion, shoes, accessories, home, electronics and beauty. A curated selection, delivered anywhere in Tunisia.",shopNow:"Shop now",t1:"Delivery across Tunisia",t1s:"Free from "+FREE_SHIP+" TND",t2:"Cash on delivery",t2s:"Pay when you receive",t3:"Easy ordering",t3s:"Confirmed by phone",originTitle:"Transparent sourcing",originText:"YesStyle products are imported from France. Medicube products are purchased from the official Medicube website.",originNote:"Batch and durability details depend on the current stock and packaging.",shopTag:"The selection",shopH:"Our store",search:"Search a product…",sNew:"Newest",sAsc:"Price: low to high",sDesc:"Price: high to low",all:"All",out:"Sold out",none:"No products found.",footP:"All in one. Just Deuro. — Your online store in Tunisia, cash on delivery.",info:"Information",follow:"Follow us",yourCart:"Your cart",sub:"Subtotal",shipping:"Delivery",total:"Total",order:"Checkout",free:"Free",emptyCart:"Your cart is empty.",left:a=>`Only <b>${a}</b> left for free delivery`,got:"Free delivery unlocked ✓",size:"Size",shoe:"Shoe size",gender:"Category",add:"Add to cart",pickSize:"Please choose a size.",pickShoe:"Please choose a shoe size.",pickGender:"Please choose Men or Women.",added:"Added to cart",remove:"Remove",ofH:"Complete your order",ofP:"Cash payment on delivery.",lname:"Last name",fname:"First name",phone:"Phone (8 digits)",gov:"Governorate",addr:"Full address",choose:"Choose…",send:"Send via Instagram",ofNote:"The order message will be copied. Paste it into the Instagram chat and send it. We'll confirm by phone.",errFill:"Please fill in all fields.",errTel:"Phone number must have 8 digits.",copied:"Message copied! Paste it in Instagram.",toPay:"To pay on delivery"},
-ar:{cart:"السلة",home:"الرئيسية",cats:"الأصناف",promos:"التخفيضات",news:"الجديد",men:"رجال",women:"نساء",contact:"اتصل بنا",cgv:"شروط البيع",mentions:"البيانات القانونية",heroTag:"متجر إلكتروني · تونس",heroA:"كل شيء في مكان واحد.",heroP:"ملابس، أحذية، إكسسوارات، منزل، إلكترونيات وجمال. تشكيلة مختارة بعناية تصلك إلى أي مكان في تونس.",shopNow:"اكتشف المتجر",t1:"توصيل لكامل تونس",t1s:"مجاني ابتداءً من "+FREE_SHIP+" د.ت",t2:"الدفع عند الاستلام",t2s:"نقدًا عند التسليم",t3:"طلب سهل",t3s:"تأكيد عبر الهاتف",originTitle:"مصادر المنتجات",originText:"منتجات YesStyle مستوردة من فرنسا. منتجات Medicube مشتراة من الموقع الرسمي لـ Medicube.",originNote:"تختلف معلومات التشغيلة ومدة الصلاحية حسب المخزون والعبوة.",shopTag:"التشكيلة",shopH:"متجرنا",search:"ابحث عن منتج…",sNew:"الأحدث",sAsc:"السعر تصاعديًا",sDesc:"السعر تنازليًا",all:"الكل",out:"نفدت الكمية",none:"لا توجد منتجات.",footP:"كل شيء في مكان واحد. Just Deuro. — متجرك الإلكتروني في تونس، الدفع عند الاستلام.",info:"معلومات",follow:"تابعونا",yourCart:"سلّتك",sub:"المجموع الفرعي",shipping:"التوصيل",total:"المجموع",order:"اطلب الآن",free:"مجاني",emptyCart:"سلّتك فارغة.",left:a=>`بقي <b>${a}</b> للحصول على توصيل مجاني`,got:"حصلت على توصيل مجاني ✓",size:"المقاس",shoe:"مقاس الحذاء",gender:"الفئة",add:"أضف إلى السلة",pickSize:"اختر المقاس.",pickShoe:"اختر مقاس الحذاء.",pickGender:"اختر رجال أو نساء.",added:"تمت الإضافة إلى السلة",remove:"حذف",ofH:"إتمام الطلب",ofP:"الدفع نقدًا عند الاستلام.",lname:"اللقب",fname:"الاسم",phone:"الهاتف (8 أرقام)",gov:"الولاية",addr:"العنوان الكامل",choose:"اختر…",send:"أرسل عبر إنستغرام",ofNote:"سيتم نسخ رسالة الطلب. الصقها في محادثة إنستغرام وأرسلها. سنتصل بك للتأكيد.",errFill:"يرجى ملء جميع الحقول.",errTel:"يجب أن يتكون رقم الهاتف من 8 أرقام.",copied:"تم نسخ الرسالة! الصقها في إنستغرام.",toPay:"المبلغ عند الاستلام"}
+fr:{cart:"Panier",home:"Accueil",cats:"Catégories",promos:"Promotions",news:"Nouveautés",men:"Homme",women:"Femme",contact:"Contact",cgv:"CGV",mentions:"Mentions légales",heroTag:"Boutique en ligne · Tunisie",heroA:"Tout en un.",heroP:"Mode, chaussures, accessoires, maison, électronique et beauté. Une sélection soignée, livrée chez vous partout en Tunisie.",shopNow:"Découvrir la boutique",serviceDelivery:"Livraison en Tunisie, offerte dès "+FREE_SHIP+" TND",servicePayment:"Paiement en espèces à la livraison",originTitle:"Tous nos produits sont importés de France",originCaption:"Achetés sur les sites officiels de YesStyle et de Medicube.",shopTag:"La sélection",shopH:"Notre boutique",search:"Rechercher un produit…",sNew:"Nouveautés",sAsc:"Prix croissant",sDesc:"Prix décroissant",all:"Tous",out:"Épuisé",none:"Aucun produit trouvé.",footP:"Tout en un. Just Deuro. — Votre boutique en ligne en Tunisie, paiement à la livraison.",info:"Informations",follow:"Suivez-nous",yourCart:"Votre panier",sub:"Sous-total",shipping:"Livraison",total:"Total",order:"Continuer vers la commande",free:"Offerte",emptyCart:"Votre panier est vide.",left:a=>`Plus que <b>${a}</b> pour la livraison gratuite`,got:"Livraison gratuite débloquée ✓",size:"Taille",shoe:"Pointure",gender:"Catégorie",add:"Ajouter au panier",pickSize:"Choisissez une taille.",pickShoe:"Choisissez une pointure.",pickGender:"Choisissez Homme ou Femme.",added:"Ajouté au panier",remove:"Retirer",ofH:"Finaliser la commande",ofP:"Paiement en espèces à la livraison.",lname:"Nom",fname:"Prénom",phone:"Téléphone (8 chiffres)",gov:"Gouvernorat",addr:"Adresse complète",choose:"Choisir…",send:"Envoyer via Instagram",ofNote:"Le message de commande sera copié. Collez-le dans la conversation Instagram et envoyez-le. Nous vous confirmerons par téléphone.",errFill:"Merci de remplir tous les champs.",errTel:"Le téléphone doit contenir 8 chiffres.",copied:"Message copié ! Collez-le dans Instagram.",toPay:"À payer à la livraison"},
+en:{cart:"Cart",home:"Home",cats:"Categories",promos:"Sale",news:"New in",men:"Men",women:"Women",contact:"Contact",cgv:"Terms of sale",mentions:"Legal notice",heroTag:"Online store · Tunisia",heroA:"All in one.",heroP:"Fashion, shoes, accessories, home, electronics and beauty. A curated selection, delivered anywhere in Tunisia.",shopNow:"Shop now",serviceDelivery:"Delivery across Tunisia, free from "+FREE_SHIP+" TND",servicePayment:"Cash on delivery",originTitle:"All our products are imported from France",originCaption:"Purchased from the official YesStyle and Medicube websites.",shopTag:"The selection",shopH:"Our store",search:"Search a product…",sNew:"Newest",sAsc:"Price: low to high",sDesc:"Price: high to low",all:"All",out:"Sold out",none:"No products found.",footP:"All in one. Just Deuro. — Your online store in Tunisia, cash on delivery.",info:"Information",follow:"Follow us",yourCart:"Your cart",sub:"Subtotal",shipping:"Delivery",total:"Total",order:"Continue to checkout",free:"Free",emptyCart:"Your cart is empty.",left:a=>`Only <b>${a}</b> left for free delivery`,got:"Free delivery unlocked ✓",size:"Size",shoe:"Shoe size",gender:"Category",add:"Add to cart",pickSize:"Please choose a size.",pickShoe:"Please choose a shoe size.",pickGender:"Please choose Men or Women.",added:"Added to cart",remove:"Remove",ofH:"Complete your order",ofP:"Cash payment on delivery.",lname:"Last name",fname:"First name",phone:"Phone (8 digits)",gov:"Governorate",addr:"Full address",choose:"Choose…",send:"Send via Instagram",ofNote:"The order message will be copied. Paste it into the Instagram chat and send it. We'll confirm by phone.",errFill:"Please fill in all fields.",errTel:"Phone number must have 8 digits.",copied:"Message copied! Paste it in Instagram.",toPay:"To pay on delivery"},
+
 };
 
 const LEGAL_TXT = {
 contact:{
  fr:()=>`<h2>Contact</h2><p>Pour toute question, écrivez-nous sur Instagram : <a href="${igUrl()}" target="_blank" rel="noopener">@${INSTAGRAM}</a>.</p>${LEGAL.tel?`<p>Téléphone : ${esc(LEGAL.tel)}</p>`:""}${LEGAL.email?`<p>E-mail : ${esc(LEGAL.email)}</p>`:""}${LEGAL.adresse?`<p>Adresse : ${esc(LEGAL.adresse)}</p>`:""}`,
  en:()=>`<h2>Contact</h2><p>For any question, message us on Instagram: <a href="${igUrl()}" target="_blank" rel="noopener">@${INSTAGRAM}</a>.</p>${LEGAL.tel?`<p>Phone: ${esc(LEGAL.tel)}</p>`:""}${LEGAL.email?`<p>Email: ${esc(LEGAL.email)}</p>`:""}${LEGAL.adresse?`<p>Address: ${esc(LEGAL.adresse)}</p>`:""}`,
- ar:()=>`<h2>اتصل بنا</h2><p>لأي استفسار، راسلنا على إنستغرام: <a href="${igUrl()}" target="_blank" rel="noopener">@${INSTAGRAM}</a>.</p>${LEGAL.tel?`<p>الهاتف: ${esc(LEGAL.tel)}</p>`:""}${LEGAL.email?`<p>البريد الإلكتروني: ${esc(LEGAL.email)}</p>`:""}${LEGAL.adresse?`<p>العنوان: ${esc(LEGAL.adresse)}</p>`:""}`
+
 },
 cgv:{
  fr:()=>`<h2>Conditions générales de vente</h2>
@@ -449,27 +527,19 @@ cgv:{
 <h3>2. Commande</h3><p>La commande est passée via le formulaire du site puis transmise par message Instagram. Elle n'est définitive qu'après confirmation par téléphone.</p>
 <h3>3. Prix et paiement</h3><p>Les prix sont indiqués en dinars tunisiens (TND), toutes taxes comprises. Le paiement s'effectue exclusivement en espèces à la livraison.</p>
 <h3>4. Livraison</h3><p>Nous livrons dans les 24 gouvernorats de Tunisie. Les frais de livraison sont de ${SHIP_FEE} TND, offerts à partir de ${FREE_SHIP} TND d'achat.</p>
-<h3>5. Droit de renonciation</h3><p>Conformément à la loi n° 2000-83, le client dispose d'un délai de 10 jours ouvrables à compter de la réception du produit pour y renoncer. Le produit doit être retourné dans son état d'origine ; les frais de retour sont à la charge du client. Le remboursement intervient dans les 10 jours suivant le retour.</p>
-<h3>6. Disponibilité</h3><p>En cas d'indisponibilité d'un produit après commande, le client en est informé par téléphone et peut annuler sans frais.</p>`,
+<h3>5. Disponibilité</h3><p>En cas d'indisponibilité d'un produit après commande, le client en est informé par téléphone et peut annuler sans frais.</p>`,
  en:()=>`<h2>Terms of sale</h2>
 <h3>1. Purpose</h3><p>These terms govern sales on Deuro.tn, in accordance with Tunisian Law No. 2000-83 of 9 August 2000 on electronic exchanges and commerce.</p>
 <h3>2. Orders</h3><p>Orders are placed through the website form and sent by Instagram message. An order is final only once confirmed by phone.</p>
 <h3>3. Prices and payment</h3><p>Prices are in Tunisian dinars (TND), all taxes included. Payment is made in cash on delivery only.</p>
 <h3>4. Delivery</h3><p>We deliver to all 24 governorates of Tunisia. Delivery costs ${SHIP_FEE} TND, free from ${FREE_SHIP} TND.</p>
-<h3>5. Right of withdrawal</h3><p>Under Law No. 2000-83, customers have 10 working days from receipt of the product to withdraw. The product must be returned in its original condition; return costs are paid by the customer. Refunds are made within 10 days of the return.</p>
-<h3>6. Availability</h3><p>If a product becomes unavailable after ordering, the customer is informed by phone and may cancel at no cost.</p>`,
- ar:()=>`<h2>الشروط العامة للبيع</h2>
-<h3>1. الموضوع</h3><p>تنظم هذه الشروط المبيعات على موقع Deuro.tn، وفقًا للقانون التونسي عدد 83 لسنة 2000 المؤرخ في 9 أوت 2000 المتعلق بالمبادلات والتجارة الإلكترونية.</p>
-<h3>2. الطلب</h3><p>يتم الطلب عبر استمارة الموقع ثم يُرسل برسالة على إنستغرام، ولا يصبح نهائيًا إلا بعد التأكيد عبر الهاتف.</p>
-<h3>3. الأسعار والدفع</h3><p>الأسعار بالدينار التونسي (د.ت) وتشمل جميع الأداءات. يتم الدفع نقدًا عند الاستلام فقط.</p>
-<h3>4. التوصيل</h3><p>نوصل إلى ولايات تونس الأربع والعشرين. معلوم التوصيل ${SHIP_FEE} د.ت، ومجاني ابتداءً من ${FREE_SHIP} د.ت.</p>
-<h3>5. حق العدول</h3><p>طبقًا للفصل 30 من القانون عدد 83 لسنة 2000، للحريف أجل 10 أيام عمل بداية من تاريخ استلام المنتج للعدول عن الشراء. يجب إرجاع المنتج في حالته الأصلية، وتكون مصاريف الإرجاع على عاتق الحريف. يتم استرجاع المبلغ في أجل 10 أيام من تاريخ الإرجاع.</p>
-<h3>6. التوفر</h3><p>في حال عدم توفر منتج بعد الطلب، يُعلم الحريف هاتفيًا ويمكنه الإلغاء دون مصاريف.</p>`
+<h3>5. Availability</h3><p>If a product becomes unavailable after ordering, the customer is informed by phone and may cancel at no cost.</p>`,
+
 },
 mentions:{
  fr:()=>legalList("Mentions légales",{raison:"Éditeur",matricule:"Matricule fiscal",adresse:"Adresse",tel:"Téléphone",email:"E-mail",hebergeur:"Hébergeur"}),
  en:()=>legalList("Legal notice",{raison:"Publisher",matricule:"Tax ID",adresse:"Address",tel:"Phone",email:"Email",hebergeur:"Hosting"}),
- ar:()=>legalList("البيانات القانونية",{raison:"الناشر",matricule:"المعرّف الجبائي",adresse:"العنوان",tel:"الهاتف",email:"البريد الإلكتروني",hebergeur:"الاستضافة"})
+
 }};
 function legalList(h,labels){let s=`<h2>${h}</h2><p><b>Deuro.tn</b></p><ul>`;for(const k in labels)if(LEGAL[k])s+=`<li><b>${labels[k]} :</b> ${esc(LEGAL[k])}</li>`;return s+"</ul>";}
 
@@ -477,25 +547,24 @@ function legalList(h,labels){let s=`<h2>${h}</h2><p><b>Deuro.tn</b></p><ul>`;for
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const igUrl=()=>`https://ig.me/m/${INSTAGRAM}`;
-let lang=localStorage.getItem("deuro_lang")||"fr";
+let lang=localStorage.getItem("deuro_lang")==="en"?"en":"fr";
 let products=[], loaded=false;
 let cart=JSON.parse(localStorage.getItem("deuro_cart")||"[]");
 let F={cat:"all",q:"",sort:"new",g:"all",promo:false};
 const t=k=>T[lang][k]??T.fr[k];
-const money=n=>{const v=(Math.round(n*100)/100).toString();return lang==="ar"?`${v} د.ت`:`${v} TND`;};
+const money=n=>{const v=(Math.round(n*100)/100).toString();return `${v} TND`;};
 const catName=c=>lang==="fr"||!CATS[c]?c:CATS[c][lang];
 const isShoe=p=>p.category==="Chaussures";
 
 /* ================= stockage local (sans Firebase) ================= */
 const OLDCAT={Tshirt:"Vêtements",Shoes:"Chaussures",Cap:"Accessoires",Other:"Autres"};
-const norm=d=>{const c=d.category||d.cat||"";return {...d,images:d.images||d.imgs||[],description:d.description??d.desc??"",category:OLDCAT[c]||c,homme:d.homme??(d.genres||[]).includes("homme"),femme:d.femme??(d.genres||[]).includes("femme"),createdAt:d.createdAt||d.created||0,sizes:(d.sizes||[]).filter(x=>x&&x!=="Unique")};};
+const norm=d=>{const c=d.category||d.cat||"";return {...d,images:window.deuroGallery(d),description:d.description??d.desc??"",category:OLDCAT[c]||c,homme:d.homme??(d.genres||[]).includes("homme"),femme:d.femme??(d.genres||[]).includes("femme"),createdAt:d.createdAt||d.created||0,sizes:(d.sizes||[]).filter(x=>x&&x!=="Unique")};};
 const DB_KEY="deuro_products";
 const API_BASE="/api";
 let apiOnline=false;
 async function adminToken(){let token=sessionStorage.getItem("deuro_admin_token");if(!token){token=prompt("Jeton d’administration :");if(token)sessionStorage.setItem("deuro_admin_token",token);}return token||"";}
 async function adminRequest(url,options={}){const token=await adminToken();if(!token)throw new Error("Jeton d’administration requis.");const response=await fetch(url,{...options,headers:{"Content-Type":"application/json","x-admin-token":token,...options.headers}});if(response.status===401){sessionStorage.removeItem("deuro_admin_token");throw new Error("Jeton incorrect.");}if(!response.ok)throw new Error((await response.json().catch(()=>({}))).error||"Échec de l’enregistrement.");return response.status===204?null:response.json();}
 async function syncProductsFromDatabase(){try{const response=await fetch(`${API_BASE}/products`);if(!response.ok)throw new Error();const data=await response.json();if(!Array.isArray(data))throw new Error();apiOnline=true;if(data.length){products=data.map(norm);saveLocal();renderAll();}}catch(_){apiOnline=false;}}
-const IMAGE_MIGRATION_KEY="deuro_product_images_v3";
 const PRICE_MIGRATION_KEY="deuro_product_prices_v3";
 function saveLocal(){
   try{localStorage.setItem(DB_KEY,JSON.stringify(products));return true;}
@@ -506,22 +575,19 @@ try{
   const stored = JSON.parse(localStorage.getItem(DB_KEY)||"null");
   if(Array.isArray(stored) && stored.length){
     const byId = Object.fromEntries(DEFAULT_PRODUCTS.map(x=>[x.id, x]));
-    const migrateImages = localStorage.getItem(IMAGE_MIGRATION_KEY) !== "1";
     const migratePrices = localStorage.getItem(PRICE_MIGRATION_KEY) !== "1";
     const updated = stored.map(x => {
       if (!byId[x.id]) return x;
       if (x.id.startsWith("deuro_beaute_")) return {
         ...x,
-        ...(migrateImages ? {images: byId[x.id].images} : {}),
         ...(migratePrices ? {name: byId[x.id].name, description: byId[x.id].description, price: byId[x.id].price, oldPrice: null, supplier: byId[x.id].supplier, batchNumber: x.batchNumber || "", expiryDate: x.expiryDate || "", pao: x.pao || ""} : {})
       };
-      return (!x.images || !x.images.length) ? {...x, images: byId[x.id].images} : x;
+      return x;
     });
     const existingIds = new Set(updated.map(x=>x.id));
     const missing = DEFAULT_PRODUCTS.filter(x=>!existingIds.has(x.id));
     products = [...updated, ...missing].map(norm);
     if (saveLocal()) {
-      if (migrateImages) localStorage.setItem(IMAGE_MIGRATION_KEY, "1");
       if (migratePrices) {
         const pricesById = Object.fromEntries(DEFAULT_PRODUCTS.map(x=>[x.id,x.price]));
         cart = cart.map(line => pricesById[line.id] ? {...line, name: byId[line.id].name, price: pricesById[line.id], img: byId[line.id].images[0] || line.img} : line);
@@ -532,7 +598,6 @@ try{
   } else {
     products = DEFAULT_PRODUCTS.map(norm);
     saveLocal();
-    localStorage.setItem(IMAGE_MIGRATION_KEY, "1");
     localStorage.setItem(PRICE_MIGRATION_KEY, "1");
   }
 }catch(_){products=DEFAULT_PRODUCTS.map(norm);}
@@ -541,13 +606,12 @@ loaded=true;
 /* ================= i18n ================= */
 function applyLang(){
   document.documentElement.lang=lang;
-  document.documentElement.dir=lang==="ar"?"rtl":"ltr";
   $$("[data-i]").forEach(el=>{el.innerHTML=t(el.dataset.i);});
   $$("#langs button").forEach(b=>b.classList.toggle("on",b.dataset.l===lang));
   $("#q").placeholder=t("search");
   const so=$("#sort").options;so[0].text=t("sNew");so[1].text=t("sAsc");so[2].text=t("sDesc");
   const g=$$("#gseg button");g[0].textContent=t("all");g[1].textContent=t("men");g[2].textContent=t("women");
-  $("#govSel").innerHTML=`<option value="">${t("choose")}</option>`+GOVS.map(g=>`<option value="${g[0]}">${lang==="ar"?g[1]:g[0]}</option>`).join("");
+  $("#govSel").innerHTML=`<option value="">${t("choose")}</option>`+GOVS.map(g=>`<option value="${g}">${g}</option>`).join("");
   renderAll(); renderCart();
 }
 $$("#langs button").forEach(b=>b.onclick=()=>{lang=b.dataset.l;localStorage.setItem("deuro_lang",lang);applyLang();});
@@ -576,17 +640,24 @@ function filtered(){
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}}),{threshold:.1});
 function renderGrid(){
   const g=$("#grid");
-  if(!loaded){g.innerHTML=Array(8).fill(`<div class="skel"><div class="ph" style="aspect-ratio:3/4;border-radius:4px"></div><div class="l s"></div><div class="l"></div></div>`).join("");return;}
+  if(!loaded){g.innerHTML=Array(8).fill(`<div class="skel"><div class="ph" style="aspect-ratio:1;border-radius:4px"></div><div class="l s"></div><div class="l"></div></div>`).join("");return;}
   const l=filtered();
   if(!l.length){g.innerHTML=`<div class="empty">${t("none")}</div>`;return;}
   g.innerHTML=l.map((p,i)=>{
-    const im=p.images||[];const pct=p.oldPrice>p.price?Math.round((1-p.price/p.oldPrice)*100):0;
+    const images=p.images||[];
+    const primary=images[0];
+    const pct=p.oldPrice>p.price?Math.round((1-p.price/p.oldPrice)*100):0;
     return `<article class="card" data-id="${p.id}" style="transition-delay:${(i%4)*70}ms">
       <div class="ph">${pct?`<span class="badge promo">-${pct}%</span>`:""}${p.soldOut?`<span class="badge out">${t("out")}</span>`:""}
-      ${im[0]?`<img src="${im[0]}" alt="${esc(p.name)}" loading="lazy">`:""}${im[1]?`<img class="b" src="${im[1]}" alt="" loading="lazy">`:""}</div>
+      ${primary?`<img src="${esc(primary)}" alt="${esc(p.name)}" loading="lazy">`:""}</div>
       <div class="cat lbl">${esc(catName(p.category))}</div><h3>${esc(p.name)}</h3>
       <div class="price">${money(p.price)}${pct?`<s>${money(p.oldPrice)}</s>`:""}</div></article>`;}).join("");
-  $$(".card").forEach(c=>{io.observe(c);c.onclick=()=>{window.location.href=`produit.html?id=${encodeURIComponent(c.dataset.id)}`;};});
+  $$(".card").forEach(card=>{
+    io.observe(card);
+    card.onclick=()=>{
+      window.location.href=`produit.html?id=${encodeURIComponent(card.dataset.id)}`;
+    };
+  });
 }
 function renderAll(){renderChips();renderGrid();}
 $("#q").oninput=e=>{F.q=e.target.value.trim();renderGrid();};
@@ -595,8 +666,18 @@ $$("#gseg button").forEach(b=>b.onclick=()=>{F.g=b.dataset.g;$$("#gseg button").
 $$("#gseg button")[0].classList.add("on");
 
 /* ================= navigation ================= */
-function openSide(on){$("#side").classList.toggle("on",on);$("#ov").classList.toggle("on",on);}
-$("#burger").onclick=()=>openSide(true);
+function openSide(on){
+  const side=$("#side"), burger=$("#burger");
+  if(on && $("#cart").classList.contains("on")) openCart(false);
+  if(!on && side.contains(document.activeElement)) burger.focus({preventScroll:true});
+  side.inert=!on;
+  side.classList.toggle("on",on);
+  burger.setAttribute("aria-expanded",String(on));
+  $("#ov").classList.toggle("on",on || $("#cart").classList.contains("on"));
+  if(on) $("#sideClose").focus();
+}
+$("#burger").onclick=()=>openSide(!$("#side").classList.contains("on"));
+$("#sideClose").onclick=()=>openSide(false);
 $("#ov").onclick=()=>{openSide(false);openCart(false);};
 $("#catTgl").onclick=()=>{const l=$("#catList");l.classList.toggle("on");$("#catArr").textContent=l.classList.contains("on")?"−":"+";};
 function goShop(){openSide(false);renderAll();syncSeg();$("#shop").scrollIntoView({behavior:"smooth"});}
@@ -635,9 +716,9 @@ function openProduct(id){
    ${both?`<div class="opt"><span class="lbl">${t("gender")}</span><div class="opts" id="oG"><button data-v="Homme">${t("men")}</button><button data-v="Femme">${t("women")}</button></div></div>`:""}
    <div class="err" id="pErr"></div>
    <button class="btn" style="width:100%;margin-top:8px" id="addB" ${p.soldOut?"disabled":""}>${p.soldOut?t("out"):t("add")}</button></div></div>`;
-  const tr=$("#pBody .tr");const go=i=>{idx=(i+im.length)%im.length;tr.style.transform=`translateX(${(lang==="ar"?1:-1)*idx*100}%)`;$$("#pBody .dots i").forEach((d,j)=>d.classList.toggle("on",j===idx));};
+  const tr=$("#pBody .tr");const go=i=>{idx=(i+im.length)%im.length;tr.style.transform=`translateX(${-idx*100}%)`;$$("#pBody .dots i").forEach((d,j)=>d.classList.toggle("on",j===idx));};
   $("#pBody .p")&&($("#pBody .p").onclick=()=>go(idx-1));$("#pBody .nx")&&($("#pBody .nx").onclick=()=>go(idx+1));
-  let sx=0;tr.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});tr.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)go(idx+((d<0)!==(lang==="ar")?1:-1));});
+  let sx=0;tr.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});tr.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)go(idx+(d<0?1:-1));});
   const bindOpts=(id,key)=>$$(`#${id} button`).forEach(b=>b.onclick=()=>{sel[key]=b.dataset.v;$$(`#${id} button`).forEach(x=>x.classList.toggle("on",x===b));$("#pErr").textContent="";});
   bindOpts("oS","size");bindOpts("oG","gender");
   $("#addB").onclick=()=>{
@@ -687,15 +768,11 @@ $("#lines").onclick=e=>{const b=e.target.closest("button[data-a]");if(!b)return;
   if(a==="x"||l.qty<=0){cart=cart.filter(x=>x!==l);saveCart();el.classList.add("rm");el.addEventListener("animationend",()=>{el.remove();renderCart();},{once:true});renderCartTotalsOnly();return;}
   saveCart();renderCart();};
 function renderCartTotalsOnly(){const keep=$("#lines").innerHTML;renderCart();}
-function openCart(on){$("#cart").classList.toggle("on",on);$("#ov").classList.toggle("on",on||$("#side").classList.contains("on"));document.body.style.overflow=on?"hidden":"";}
-$("#cartBtn").onclick=()=>openCart(true);$("#cartX").onclick=()=>openCart(false);
+function openCart(on){if(on) openSide(false);$("#cartBtn").setAttribute("aria-expanded",String(on));$("#cart").classList.toggle("on",on);$("#ov").classList.toggle("on",on||$("#side").classList.contains("on"));document.body.style.overflow=on?"hidden":"";}
+$("#cartBtn").onclick=()=>openCart(!$("#cart").classList.contains("on"));$("#cartX").onclick=()=>openCart(false);
 
 /* ================= commande ================= */
-$("#checkout").onclick=()=>{if(!cart.length)return;openCart(false);
-  const{sub,ship,tot}=totals();
-  $("#oSum").innerHTML=cart.map(l=>`<div class="row"><span>${l.qty} × ${esc(l.name)}</span><span>${money(l.price*l.qty)}</span></div>`).join("")+
-   `<div class="row"><span>${t("shipping")}</span><span>${ship?money(ship):t("free")}</span></div><div class="row t" style="margin:6px 0 0"><span>${t("toPay")}</span><span>${money(tot)}</span></div>`;
-  $("#oErr").textContent="";openModal("oModal");};
+$("#checkout").onclick=()=>{if(!cart.length)return;openCart(false);location.href="panier.html";};
 $("#oForm").tel.addEventListener("input",e=>e.target.value=e.target.value.replace(/\D/g,"").slice(0,8));
 $("#oForm").onsubmit=async e=>{
   e.preventDefault();const f=e.target;const d=Object.fromEntries(new FormData(f));
@@ -737,7 +814,7 @@ function renderAdmin(){
    <div class="f"><label>Date de durabilité minimale (mois/année)</label><input name="expiryDate" type="month" value="${esc(p.expiryDate||"")}"></div></div>
    <div class="form g" style="padding:0"><div class="f"><label>PAO après ouverture (optionnel)</label><input name="pao" value="${esc(p.pao||"")}" placeholder="Ex. 12M"></div><p class="note">Recopie uniquement les informations présentes sur l’emballage. Certains cosmétiques indiquent une PAO au lieu d’une date d’expiration.</p></div>
    <div class="f"><label>Description</label><textarea name="description" rows="3">${esc(p.description||"")}</textarea></div>
-   <div class="f"><label>Photos du produit (1 à 4 images, la première est la principale)</label><input type="file" id="imgs" accept="image/*" multiple><div class="thumbs" id="th"></div></div>
+   <div class="f"><label>Photos du produit (facultatives, la première est la principale)</label><input type="file" id="imgs" accept="image/*" multiple><div class="thumbs" id="th"></div></div>
    <div class="err" id="pfE"></div>
    <div style="display:flex;gap:10px;margin-top:8px"><button class="btn">${editing?"Enregistrer":"Ajouter"}</button>${editing?`<button type="button" class="btn ghost" id="cancel" style="color:var(--noir)">Annuler</button>`:""}</div>
   </form>
@@ -751,12 +828,35 @@ function renderAdmin(){
     products=products.filter(q=>q.id!==x.dataset.d);saveLocal();
     if(editing===x.dataset.d)editing=null;
     renderAll();renderAdmin();toast("Produit supprimé");}});
-  $("#imgs").onchange=async e=>{for(const file of [...e.target.files].slice(0,Math.max(0,4-draftImgs.length)))draftImgs.push(await compress(file));e.target.value="";drawThumbs();};
+  const imageInput=$("#imgs"), productForm=$("#pf");
+  let importingImages=false;
+  imageInput.onchange=async ()=>{
+    const selected=[...imageInput.files];
+    const draft=draftImgs;
+    let failed=false;
+    importingImages=true;
+    imageInput.disabled=true;
+    $("#pfE").textContent="";
+    try {
+      for(const file of selected){
+        try { draft.push(await compress(file)); }
+        catch (_) { failed=true; }
+      }
+      if(productForm.isConnected && draftImgs===draft){
+        drawThumbs();
+        if(failed) $("#pfE").textContent="Certaines photos n’ont pas pu être lues.";
+      }
+    } finally {
+      imageInput.value="";
+      imageInput.disabled=false;
+      importingImages=false;
+    }
+  };
   $("#pf").onsubmit=async e=>{e.preventDefault();const f=e.target;
-    if(draftImgs.length>4)return $("#pfE").textContent="Ajoute au maximum quatre photos par produit.";
+    if(importingImages)return $("#pfE").textContent="Patiente pendant le chargement des photos.";
     const data={name:f.name.value.trim(),price:+f.price.value,oldPrice:f.oldPrice.value?+f.oldPrice.value:null,category:f.category.value,
       sizes:f.sizes.value.split(",").map(s=>s.trim()).filter(Boolean),homme:f.homme.checked,femme:f.femme.checked,soldOut:f.soldOut.checked,
-      description:f.description.value.trim(),supplier:f.supplier.value.trim(),batchNumber:f.batchNumber.value.trim(),expiryDate:f.expiryDate.value,pao:f.pao.value.trim(),images:draftImgs};
+      description:f.description.value.trim(),supplier:f.supplier.value.trim(),batchNumber:f.batchNumber.value.trim(),expiryDate:f.expiryDate.value,pao:f.pao.value.trim(),images:draftImgs.slice(),galleryCustomized:true};
     if(!data.name||!(data.price>=0))return $("#pfE").textContent="Nom et prix obligatoires.";
     const size=new Blob([JSON.stringify(data)]).size;if(size>1000000)return $("#pfE").textContent=`Trop lourd (${Math.round(size/1024)} Ko, max ~1000 Ko). Retirez une photo.`;
     const backup=products.slice();
@@ -764,14 +864,14 @@ function renderAdmin(){
       if(editing){const i=products.findIndex(x=>x.id===editing);products[i]=norm({...products[i],...data,id:editing});}
       else products.push(norm({...data,id:"p"+Date.now(),createdAt:Date.now()}));
       if(apiOnline){try{const saved=await adminRequest(`${API_BASE}/products`,{method:"POST",body:JSON.stringify(products.find(x=>x.id===(editing||products.at(-1).id)))});const i=products.findIndex(x=>x.id===saved.id);if(i>=0)products[i]=norm(saved);}catch(err){products=backup;return $("#pfE").textContent=err.message;}}
-      if(!saveLocal()){products=backup;return $("#pfE").textContent="Stockage local plein.";}
+      if(!saveLocal()&&!apiOnline){products=backup;return $("#pfE").textContent="Stockage local plein.";}
       renderAll();
       toast(editing?"Produit modifié":"Produit ajouté");editing=null;draftImgs=[];renderAdmin();
     }catch(err){console.error(err);products=backup;$("#pfE").textContent="Erreur d'enregistrement : "+err.message;}};
 }
 function drawThumbs(){const th=$("#th");if(!th)return;th.innerHTML=draftImgs.map((s,i)=>`<div><img src="${s}"><button type="button" data-r="${i}">×</button></div>`).join("");
   $$("#th [data-r]").forEach(b=>b.onclick=()=>{draftImgs.splice(+b.dataset.r,1);drawThumbs();});}
-function compress(file,max=900,q=.72){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const img=new Image();img.onload=()=>{const s=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=img.width*s;c.height=img.height*s;c.getContext("2d").drawImage(img,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",q));};img.onerror=rej;img.src=r.result;};r.onerror=rej;r.readAsDataURL(file);});}
+function compress(file,max=900,q=.72){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>{const img=new Image();img.onload=()=>{const s=Math.min(1,max/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=Math.max(1,Math.round(img.width*s));c.height=Math.max(1,Math.round(img.height*s));c.getContext("2d").drawImage(img,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",q));};img.onerror=rej;img.src=r.result;};r.onerror=rej;r.readAsDataURL(file);});}
 
 /* ================= init ================= */
 $("#yr").textContent=new Date().getFullYear();
@@ -780,8 +880,6 @@ const initialPage=new URLSearchParams(location.search).get("page");
 if(initialPage&&LEGAL_TXT[initialPage]){$("#lBody").innerHTML=LEGAL_TXT[initialPage][lang]();openModal("lModal");}
 if(new URLSearchParams(location.search).get("cart")==="1") openCart(true);
 syncProductsFromDatabase();
-window.addEventListener("load",()=>setTimeout(()=>$("#intro").classList.add("out"),900));
-setTimeout(()=>$("#intro").classList.add("out"),3500);
 </script>
 </body>
 </html>

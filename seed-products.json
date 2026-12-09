@@ -11,7 +11,8 @@
     "soldOut": false,
     "description": "Pinceau en silicone pour appliquer les masques proprement.",
     "images": [
-      "assets/products/deuro_beaute_01.webp"
+      "assets/products/deuro_beaute_01.webp?v=officiel-1",
+      "assets/products/deuro_beaute_01-marque-1.webp?v=officiel-1"
     ],
     "createdAt": 1796780000000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -31,7 +32,10 @@
     "soldOut": false,
     "description": "Masque à l’argile pour le nettoyage des pores.",
     "images": [
-      "assets/products/deuro_beaute_02.webp"
+      "assets/products/deuro_beaute_02.webp?v=officiel-1",
+      "assets/products/deuro_beaute_02-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_02-vue-1.webp",
+      "assets/products/deuro_beaute_02-vue-2.webp"
     ],
     "createdAt": 1796779999000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -51,7 +55,10 @@
     "soldOut": false,
     "description": "Crème en capsules au PDRN et au collagène.",
     "images": [
-      "assets/products/deuro_beaute_03.webp"
+      "assets/products/deuro_beaute_03.webp?v=officiel-1",
+      "assets/products/deuro_beaute_03-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_03-marque-1.webp?v=officiel-1",
+      "assets/products/deuro_beaute_03-vue-1.webp"
     ],
     "createdAt": 1796779998000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -71,7 +78,10 @@
     "soldOut": false,
     "description": "Crème en capsules au TXA et à la niacinamide.",
     "images": [
-      "assets/products/deuro_beaute_04.webp"
+      "assets/products/deuro_beaute_04.webp?v=officiel-1",
+      "assets/products/deuro_beaute_04-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_04-marque-1.webp?v=officiel-1",
+      "assets/products/deuro_beaute_04-vue-1.webp"
     ],
     "createdAt": 1796779997000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -91,7 +101,10 @@
     "soldOut": false,
     "description": "Disques toniques à la vitamine C.",
     "images": [
-      "assets/products/deuro_beaute_05.webp"
+      "assets/products/deuro_beaute_05.webp?v=officiel-1",
+      "assets/products/deuro_beaute_05-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_05-vue-1.webp",
+      "assets/products/deuro_beaute_05-vue-2.webp"
     ],
     "createdAt": 1796779996000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -111,7 +124,10 @@
     "soldOut": false,
     "description": "Disques toniques Zero Pore 2.0.",
     "images": [
-      "assets/products/deuro_beaute_06.webp"
+      "assets/products/deuro_beaute_06.webp?v=officiel-1",
+      "assets/products/deuro_beaute_06-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_06-marque-1.webp?v=officiel-1",
+      "assets/products/deuro_beaute_06-vue-1.webp"
     ],
     "createdAt": 1796779995000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -131,7 +147,10 @@
     "soldOut": false,
     "description": "Disques toniques à l’acide kojique et au curcuma.",
     "images": [
-      "assets/products/deuro_beaute_07.webp"
+      "assets/products/deuro_beaute_07.webp?v=officiel-1",
+      "assets/products/deuro_beaute_07-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_07-marque-1.webp?v=officiel-1",
+      "assets/products/deuro_beaute_07-vue-1.webp"
     ],
     "createdAt": 1796779994000,
     "supplier": "Acheté sur le site officiel de Medicube",
@@ -151,7 +170,7 @@
     "soldOut": false,
     "description": "Masque tissu NINELESS n°7 au collagène.",
     "images": [
-      "assets/products/deuro_beaute_08.webp"
+      "assets/products/deuro_beaute_08.webp?v=officiel-1"
     ],
     "createdAt": 1796779993000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -171,7 +190,7 @@
     "soldOut": false,
     "description": "Masque tissu NINELESS n°5 à l’acide hyaluronique.",
     "images": [
-      "assets/products/deuro_beaute_09.webp"
+      "assets/products/deuro_beaute_09.webp?v=officiel-1"
     ],
     "createdAt": 1796779992000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -191,7 +210,10 @@
     "soldOut": false,
     "description": "Crème solaire SPF50+ au riz et à la niacinamide.",
     "images": [
-      "assets/products/deuro_beaute_10.webp"
+      "assets/products/deuro_beaute_10.webp?v=officiel-1",
+      "assets/products/deuro_beaute_10-vue-1.webp",
+      "assets/products/deuro_beaute_10-vue-2.webp",
+      "assets/products/deuro_beaute_10-vue-3.webp"
     ],
     "createdAt": 1796779991000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -211,7 +233,10 @@
     "soldOut": false,
     "description": "Crème apaisante Dr. Althea, format 15 ml.",
     "images": [
-      "assets/products/deuro_beaute_11.webp"
+      "assets/products/deuro_beaute_11.webp?v=officiel-1",
+      "assets/products/deuro_beaute_11-vue-1.webp",
+      "assets/products/deuro_beaute_11-vue-2.webp",
+      "assets/products/deuro_beaute_11-vue-3.webp"
     ],
     "createdAt": 1796779990000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -231,7 +256,7 @@
     "soldOut": false,
     "description": "Masque en tissu ANUA. Variante aléatoire.",
     "images": [
-      "assets/products/deuro_beaute_12.webp"
+      "assets/products/deuro_beaute_12.webp?v=officiel-1"
     ],
     "createdAt": 1796779989000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -251,7 +276,10 @@
     "soldOut": false,
     "description": "Sérum Anua à la niacinamide 10 % et au TXA 4 %.",
     "images": [
-      "assets/products/deuro_beaute_13.webp"
+      "assets/products/deuro_beaute_13.webp?v=officiel-1",
+      "assets/products/deuro_beaute_13-vue-1.webp",
+      "assets/products/deuro_beaute_13-vue-2.webp",
+      "assets/products/deuro_beaute_13-vue-3.webp"
     ],
     "createdAt": 1796779988000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -271,7 +299,9 @@
     "soldOut": false,
     "description": "Duo nettoyage : huile 200 ml et mousse 125 ml.",
     "images": [
-      "assets/products/deuro_beaute_14.webp"
+      "assets/products/deuro_beaute_14.webp?v=officiel-1",
+      "assets/products/deuro_beaute_14-marque-2.webp?v=officiel-1",
+      "assets/products/deuro_beaute_14-marque-1.webp?v=officiel-1"
     ],
     "createdAt": 1796779987000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -291,7 +321,10 @@
     "soldOut": false,
     "description": "Sérum contour des yeux au collagène végétal.",
     "images": [
-      "assets/products/deuro_beaute_15.webp"
+      "assets/products/deuro_beaute_15.webp?v=officiel-1",
+      "assets/products/deuro_beaute_15-vue-1.webp",
+      "assets/products/deuro_beaute_15-vue-2.webp",
+      "assets/products/deuro_beaute_15-vue-3.webp"
     ],
     "createdAt": 1796779986000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -311,7 +344,10 @@
     "soldOut": false,
     "description": "Crème apaisante Dr. Althea, format 50 ml.",
     "images": [
-      "assets/products/deuro_beaute_16.webp"
+      "assets/products/deuro_beaute_16.webp?v=officiel-1",
+      "assets/products/deuro_beaute_16-vue-1.webp",
+      "assets/products/deuro_beaute_16-vue-2.webp",
+      "assets/products/deuro_beaute_16-vue-3.webp"
     ],
     "createdAt": 1796779985000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -331,7 +367,10 @@
     "soldOut": false,
     "description": "Soin au rétinal, à utiliser selon les indications du produit.",
     "images": [
-      "assets/products/deuro_beaute_17.webp"
+      "assets/products/deuro_beaute_17.webp?v=officiel-1",
+      "assets/products/deuro_beaute_17-vue-1.webp",
+      "assets/products/deuro_beaute_17-vue-2.webp",
+      "assets/products/deuro_beaute_17-vue-3.webp"
     ],
     "createdAt": 1796779984000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -351,7 +390,10 @@
     "soldOut": false,
     "description": "Sérum Arencia à la vitamine C.",
     "images": [
-      "assets/products/deuro_beaute_18.webp"
+      "assets/products/deuro_beaute_18.webp?v=officiel-1",
+      "assets/products/deuro_beaute_18-vue-1.webp",
+      "assets/products/deuro_beaute_18-vue-2.webp",
+      "assets/products/deuro_beaute_18-vue-3.webp"
     ],
     "createdAt": 1796779983000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -371,7 +413,9 @@
     "soldOut": false,
     "description": "Masque capillaire Shiseido Fino, pot de 230 g.",
     "images": [
-      "assets/products/deuro_beaute_19.webp"
+      "assets/products/deuro_beaute_19.webp?v=officiel-1",
+      "assets/products/deuro_beaute_19-vue-1.webp",
+      "assets/products/deuro_beaute_19-vue-2.webp"
     ],
     "createdAt": 1796779982000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -391,7 +435,7 @@
     "soldOut": false,
     "description": "Masque tissu NINELESS n°3 à la niacinamide.",
     "images": [
-      "assets/products/deuro_beaute_20.webp"
+      "assets/products/deuro_beaute_20.webp?v=officiel-1"
     ],
     "createdAt": 1796779981000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -411,7 +455,8 @@
     "soldOut": false,
     "description": "Masque tissu NINELESS n°1 à l’acide azélaïque.",
     "images": [
-      "assets/products/deuro_beaute_21.webp"
+      "assets/products/deuro_beaute_21.webp?v=officiel-1",
+      "assets/products/deuro_beaute_21-vue-1.webp"
     ],
     "createdAt": 1796779980000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -431,7 +476,10 @@
     "soldOut": false,
     "description": "Gel nettoyant COSRX au pH légèrement acide.",
     "images": [
-      "assets/products/deuro_beaute_22.webp"
+      "assets/products/deuro_beaute_22.webp?v=officiel-1",
+      "assets/products/deuro_beaute_22-vue-1.webp",
+      "assets/products/deuro_beaute_22-vue-2.webp",
+      "assets/products/deuro_beaute_22-vue-3.webp"
     ],
     "createdAt": 1796779979000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -451,7 +499,9 @@
     "soldOut": false,
     "description": "Patchs hydrocolloïdes COSRX, 24 unités.",
     "images": [
-      "assets/products/deuro_beaute_23.webp"
+      "assets/products/deuro_beaute_23.webp?v=officiel-1",
+      "assets/products/deuro_beaute_23-marque-1.webp?v=officiel-1",
+      "assets/products/deuro_beaute_23-marque-2.webp?v=officiel-1"
     ],
     "createdAt": 1796779978000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -471,7 +521,10 @@
     "soldOut": false,
     "description": "Mousse nettoyante SKIN1004 à la Centella.",
     "images": [
-      "assets/products/deuro_beaute_24.webp"
+      "assets/products/deuro_beaute_24.webp?v=officiel-1",
+      "assets/products/deuro_beaute_24-vue-1.webp",
+      "assets/products/deuro_beaute_24-vue-2.webp",
+      "assets/products/deuro_beaute_24-vue-3.webp"
     ],
     "createdAt": 1796779977000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -491,7 +544,10 @@
     "soldOut": false,
     "description": "Nettoyant moussant ROUND LAB de la gamme Dokdo.",
     "images": [
-      "assets/products/deuro_beaute_25.webp"
+      "assets/products/deuro_beaute_25.webp?v=officiel-1",
+      "assets/products/deuro_beaute_25-vue-1.webp",
+      "assets/products/deuro_beaute_25-vue-2.webp",
+      "assets/products/deuro_beaute_25-vue-3.webp"
     ],
     "createdAt": 1796779976000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -511,7 +567,10 @@
     "soldOut": false,
     "description": "Patchs hydrocolloïdes SOME BY MI, 18 unités.",
     "images": [
-      "assets/products/deuro_beaute_26.webp"
+      "assets/products/deuro_beaute_26.webp?v=officiel-1",
+      "assets/products/deuro_beaute_26-vue-1.webp",
+      "assets/products/deuro_beaute_26-vue-2.webp",
+      "assets/products/deuro_beaute_26-vue-3.webp"
     ],
     "createdAt": 1796779975000,
     "supplier": "Importé depuis la France via YesStyle",
@@ -531,7 +590,7 @@
     "soldOut": false,
     "description": "Masque hydrogel SKIN1004 à la Centella, 25 ml.",
     "images": [
-      "assets/products/deuro_beaute_27.webp"
+      "assets/products/deuro_beaute_27.webp?v=officiel-1"
     ],
     "createdAt": 1796779974000,
     "supplier": "Importé depuis la France via YesStyle",
